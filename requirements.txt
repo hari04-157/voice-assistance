@@ -1,0 +1,5 @@
+tk
+SpeechRecognition
+pyttsx3
+pyaudio
+AppOpener
